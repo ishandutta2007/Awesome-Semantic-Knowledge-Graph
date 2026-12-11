@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry (Semantic Graph & Ontology)](https://palantir.com)**  
-
-  Enterprise operational knowledge graph platform mapping structured and unstructured data into semantic objects, kinetic actions, and relationships to power applications and AI agents.
-
-
-
-- **[Neo4j Aura (AuraDB & AuraDS)](https://neo4j.com)**  
-
-  Fully managed cloud property graph database and data science platform built for enterprise knowledge graphs, fraud networks, recommendations, and GraphRAG workloads.
-
-
-
-- **[Stardog](https://stardog.com)**  
-
-  Enterprise Knowledge Graph and data fabric platform combining W3C RDF/OWL reasoning, virtual graph virtualization across SQL/NoSQL silos, and neuro-symbolic AI.
-
-
-
-- **[Ontotext GraphDB (Cloud & Enterprise)](https://ontotext.com)**  
-
-  Semantic graph database and RDF triple store engineered for large-scale SPARQL querying, OWL 2 inferencing, text mining, and LLM knowledge graph grounding.
-
-
-
-- **[Amazon Neptune](https://amazon.com)**  
-
-  Managed graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models with high availability and Neptune Analytics.
-
-
-
-- **[TigerGraph Cloud](https://tigergraph.com)**  
-
-  Distributed native parallel graph database and analytics platform built for deep multi-hop relationship traversal, entity resolution, and real-time enterprise knowledge graphs.
-
-
-
-- **[TopBraid EDG (TopQuadrant)](https://topquadrant.com)**  
-
-  Enterprise Data Governance and semantic knowledge graph platform powered by W3C SHACL, OWL, and SKOS standards for taxonomy, ontology, and metadata management.
-
-
-
-- **[PoolParty Semantic Suite](https://poolparty.biz)**  
-
-  Enterprise taxonomy, ontology, and knowledge graph management platform combining NLP text extraction with W3C SKOS/RDF semantic standards.
-
-
-
-- **[Diffbot Knowledge Graph](https://diffbot.com)**  
-
-  Web-scale AI-constructed knowledge graph extracting billions of entities, facts, and relationships from the public web via natural language processing and computer vision.
-
-
-
-- **[Metaphor](https://metaphor.io)**  
-
-  Modern data catalog and semantic metadata knowledge graph connecting technical lineage, business glossaries, and social context across enterprise data stacks.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry (Semantic Graph & Ontology)](https://palantir.com)** | Enterprise operational knowledge graph platform mapping structured and unstructured data into semantic objects, kinetic actions, and relationships to power applications and AI agents. | AWS Marketplace Foundry Subscription Units from **$50,000–$100,000+**; narrow single-use enterprise contracts typically start around **$250,000/yr** (standard enterprise deals $500K–$2M/yr). | **Free-forever AIP / Foundry Developer Tier ($0):** sandboxed learning environment with strict platform-baked compute and storage caps (no overage charges; non-production use only). |
+| **[Neo4j Aura (AuraDB & AuraDS)](https://neo4j.com)** | Fully managed cloud property graph database and data science platform built for enterprise knowledge graphs, fraud networks, recommendations, and GraphRAG workloads. | AuraDB Professional starts at **$0.09/GB-RAM/hr** (~**$65/mo** for a 1 GB 24/7 instance); Business Critical starts at **$0.20/GB-RAM/hr** (~**$146/GB-mo**, 2 GB min). | **Free-forever AuraDB Free ($0, no card):** max **200,000 nodes**, **400,000 relationships**, **1 GB storage**; auto-pauses after 72 hrs of inactivity (deleted after 30 days paused). |
+| **[Stardog](https://stardog.com)** | Enterprise Knowledge Graph and data fabric platform combining W3C RDF/OWL reasoning, virtual graph virtualization across SQL/NoSQL silos, and neuro-symbolic AI. | AWS Marketplace software metering starts at **$5.553/hr** (`m5.2xlarge` software fee + EC2 infra), with reported federal/enterprise contracts starting around **$41,000–$95,000+/yr**. | **Free-forever Stardog Cloud Free ($0):** shared hosting, up to **1M stored edges**, **3 databases**, and **3 Voicebox DBs**; plus a **30-day free trial** on AWS Marketplace. |
+| **[Ontotext GraphDB (Cloud & Enterprise)](https://ontotext.com)** | Semantic graph database and RDF triple store engineered for large-scale SPARQL querying, OWL 2 inferencing, text mining, and LLM knowledge graph grounding. | AWS Marketplace GraphDB Enterprise 12-Core Cluster listed at **$95,000/yr** (or EC2 BYOL/hourly AMI plus underlying AWS compute & storage costs). | **Free-forever GraphDB Free ($0, license key required for v11+):** **unlimited RDF statements/triples**, capped at **2 concurrent queries** (single-core, no HA clustering or enterprise connectors). |
+| **[Amazon Neptune](https://amazon.com)** | Managed graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models with high availability and Neptune Analytics. | Provisioned `db.r6g.large` from **$0.312/hr** (~$228/mo) or `db.r5.large` from **$0.348/hr** (~$254/mo); Serverless from **$0.1098/NCU-hr** + **$0.10/GB-mo** storage + **$0.20/1M** I/O. | **30-day free trial** for new accounts: up to **750 hrs** of `db.t3.medium` or `db.t4g.medium` usage, **10M I/O requests**, **1 GB DB storage**, and **1 GB backup storage**. |
+| **[TigerGraph Cloud](https://tigergraph.com)** | Distributed native parallel graph database and analytics platform built for deep multi-hop relationship traversal, entity resolution, and real-time enterprise knowledge graphs. | TigerGraph Savanna compute starts at **$1.00/hr** (`TG-00`: 2 vCPU, 16 GB RAM; `TG-0` $2/hr; `TG-1` $4/hr) plus **$0.025/GB-mo** storage. | **Free Savanna Trial ($0/mo):** 1 R/W + 2 RO workspaces (up to **32 vCPU / 256 GB RAM**, 1 manual backup); Classic Free Tier allows **1 cluster** (max 16 vCPU, stops after 1 hr idle, deleted after 7 days). |
+| **[TopBraid EDG (TopQuadrant)](https://topquadrant.com)** | Enterprise Data Governance and semantic knowledge graph platform powered by W3C SHACL, OWL, and SKOS standards for taxonomy, ontology, and metadata management. | Annual enterprise subscription priced by seat type (full authoring seats vs. read-only *TopBraid Explorer*), modules, and data scale (no public rate card; quote-based via TopQuadrant or Azure Marketplace). | **Request-based evaluation license** (typically **30-day** server trial/PoC via sales) plus permanently free **TopBraid Composer Free Edition** desktop tool for basic RDF/OWL editing. |
+| **[PoolParty Semantic Suite](https://poolparty.biz)** | Enterprise taxonomy, ontology, and knowledge graph management platform combining NLP text extraction with W3C SKOS/RDF semantic standards. | Server-based annual subscriptions range from **~$21,000–$44,000/yr**, perpetual licenses **$36,000–$70,500**, or SaaS cloud plans from **~$1,900–$4,100/mo** (industry benchmarks). | **Public live online thesaurus demo** (interactive sandbox) + **scoped PoC / Semantic AI Starter Kit trial** arranged via sales (no self-serve free-forever tier). |
+| **[Diffbot Knowledge Graph](https://diffbot.com)** | Web-scale AI-constructed knowledge graph extracting billions of entities, facts, and relationships from the public web via natural language processing and computer vision. | Startup Plan starts at **$299/mo** (**250,000 credits/mo**, 5 req/sec; KG entity query/enhance = 25 credits/record); Plus Plan is **$899/mo** (1M credits/mo, 25 req/sec). | **Free-forever Free Plan ($0, no card):** **10,000 credits/month** (~400 KG entity records at 25 credits/record), rate-limited to **5 calls/minute** (Students program unlocks Startup tier free). |
+| **[Metaphor](https://metaphor.io)** | Modern data catalog and semantic metadata knowledge graph connecting technical lineage, business glossaries, and social context across enterprise data stacks. | Enterprise contract via AWS Marketplace Private Offers or direct sales using upfront commitment units, contract duration, and metadata/seat scope (no public list price). | **No self-serve free tier or automated trial:** guided product demos and scoped **PoC evaluations** are arranged directly through sales (`sales@metaphor.io`) or AWS Marketplace. |
 
 
 
