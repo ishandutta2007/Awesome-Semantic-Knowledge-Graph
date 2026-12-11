@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Semantic Knowledge Graph Banner" width="100%" />
+</p>
+
 # Awesome-Semantic-Knowledge-Graph
 
 ## Top Semantic Knowledge Graph Ecosystem
