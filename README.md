@@ -197,6 +197,17 @@ The Enterprise Knowledge Graph sector is estimated at **$2.9 billion in 2025** a
 
 Pull requests are welcome! Please ensure any added SaaS platform or open-source repository is active, includes factual descriptions, verified pricing/licensing details, and direct links to official sites or GitHub repositories.
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Semantic-Knowledge-Graph&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Semantic-Knowledge-Graph&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Semantic-Knowledge-Graph&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Semantic-Knowledge-Graph&type=date&legend=top-left)
+
 ## ℹ️ Disclaimer
 
 Pricing, free tier limits, revenue/valuation figures, and GitHub star counts are snapshots compiled from public sources as of December 2026 and are subject to change by their respective vendors and maintainers.
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Semantic-Knowledge-Graph**! 🙏 If you found this curated list helpful, please consider **starring ⭐**, **forking 🍴**, and **sharing 📢** this repository with your network.
+
+☕ You can also support ongoing curation and maintenance by buying a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
