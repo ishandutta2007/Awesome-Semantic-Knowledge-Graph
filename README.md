@@ -42,6 +42,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
+### Sector Overview & Market Dynamics
+
+The Enterprise Knowledge Graph sector is estimated at **$2.9 billion in 2025** and **$3.5 billion in 2026** (Grand View Research, ~21.3% CAGR toward $13.4B by 2033; narrower core graph-platform estimates place 2026 spend around **$1.5B–$1.9B**), accelerated by enterprise GraphRAG and AI agent grounding. Rather than a winner-take-all market, the sector is **moderately concentrated at the top yet broadly fragmented**: hyperscalers and flagship graph leaders (AWS, Palantir, Neo4j) capture a substantial share of enterprise revenue, while the broader ecosystem remains split across specialized RDF/OWL semantic vendors, vertical taxonomy suites, and fast-growing open-source frameworks.
+
 | Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Amazon Neptune](https://amazon.com)** | Managed graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models with high availability and Neptune Analytics. | **~$128.7B** AWS revenue (2025; Amazon >$2T market cap) | Provisioned `db.r6g.large` from **$0.312/hr** (~$228/mo) or `db.r5.large` from **$0.348/hr** (~$254/mo); Serverless from **$0.1098/NCU-hr** + **$0.10/GB-mo** storage + **$0.20/1M** I/O. | **30-day free trial** for new accounts: up to **750 hrs** of `db.t3.medium` or `db.t4g.medium` usage, **10M I/O requests**, **1 GB DB storage**, and **1 GB backup storage**. |
