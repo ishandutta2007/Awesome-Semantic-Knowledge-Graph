@@ -10,6 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Semantic-Knowledge-Graph/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Semantic-Knowledge-Graph?style=flat-square&color=brightgreen" alt="Last Commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Semantic-Knowledge-Graph/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🕸️ Awesome-Semantic-Knowledge-Graph
